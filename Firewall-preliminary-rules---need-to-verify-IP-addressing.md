@@ -17,3 +17,9 @@ Public/User
 Port 53 to 172.20.242.200, 172.20.242.10
 
 
+From Jack:
+Just some thoughts...
+
+Tim and I were talking, wondering about IP config on the "internal" segment. They have a "Public" IP, thoughts are that these are for outgoing communications to mask the real "Internal" IP of the Debian and Phantom machines.
+
+So maybe only for outgoing coms only. These "Public" IPs are also not being scored, so maybe shut them down at the machine level once configured.
